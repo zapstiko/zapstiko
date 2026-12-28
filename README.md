@@ -41,6 +41,8 @@
 | CVE-2026-116214 | Unauthenticated Account Takeover via Unbound Password-Recovery Code |
 | CVE-2026-116215 | Race Condition |
 | CVE-2026-116216 | Comment Impersonation via Mass Assignment |
+| CVE-2026-160577 | Path Traversal Leading to Remote Code Execution |
+
 
 **Security Researcher:** Abu Raihan Biswas
 
