@@ -20,7 +20,7 @@
 - ⚔️ Specialized in **Red Teaming, Penetration Testing, and Vulnerability Research**.
 - 🔍 Experienced in Web, API, Android/iOS, Infrastructure, and Cloud Security.
 - 🏆 Hall of Fame: **Nokia | Visma | CSOSA**.
-- 🔬 Discovered and reported multiple security vulnerabilities, including **3 CVEs**.
+- 🔬 Discovered and reported multiple security vulnerabilities, including **4 CVEs**.
 - 🎓 **Certified Red Team Professional (CRTP)**.
 - 🛠️ Developer of security tools for reconnaissance and vulnerability research.
 - ⚡ Interested in Advanced Exploitation, Active Directory, Reverse Engineering, and Security Research.
