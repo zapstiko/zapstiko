@@ -20,7 +20,7 @@
 - ⚔️ Specialized in **Red Teaming, Penetration Testing, and Vulnerability Research**.
 - 🔍 Experienced in Web, API, Android/iOS, Infrastructure, and Cloud Security.
 - 🏆 Hall of Fame: **Nokia | Visma | CSOSA**.
-- 🔬 Discovered and reported multiple security vulnerabilities, including **4 CVEs**.
+- 🔬 Discovered and reported multiple security vulnerabilities, including **7 CVEs**.
 - 🎓 **Certified Red Team Professional (CRTP)**.
 - 🛠️ Developer of security tools for reconnaissance and vulnerability research.
 - ⚡ Interested in Advanced Exploitation, Active Directory, Reverse Engineering, and Security Research.
@@ -34,6 +34,10 @@
   <img src="https://img.shields.io/badge/CVE--2026--116214-Account_Takeover-red?style=for-the-badge" />
   <img src="https://img.shields.io/badge/CVE--2026--116215-Race_Condition-red?style=for-the-badge" />
   <img src="https://img.shields.io/badge/CVE--2026--116216-Mass_Assignment-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CVE--2026--160577-Path_Traversal_to_RCE-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CVE--2026--163456-Unauthenticated_Upload-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CVE--2026--163458-Auth_Bypass-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CVE--2026--163459-Privilege_Escalation-red?style=for-the-badge" />
 </p>
 
 | CVE ID | Vulnerability |
@@ -42,6 +46,9 @@
 | CVE-2026-116215 | Race Condition |
 | CVE-2026-116216 | Comment Impersonation via Mass Assignment |
 | CVE-2026-160577 | Path Traversal Leading to Remote Code Execution |
+| CVE-2026-163456 | Unauthenticated File Upload & Overwrite via Filemanager |
+| CVE-2026-163458 | Pending Account Authentication Bypass via Admin Login |
+| CVE-2026-163459 | Privilege Escalation to Super-Admin via Profile Form Mass Assignment |
 
 
 **Security Researcher:** Abu Raihan Biswas
